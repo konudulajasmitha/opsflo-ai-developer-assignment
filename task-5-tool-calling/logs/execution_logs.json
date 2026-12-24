@@ -1,0 +1,97 @@
+[
+  {
+    "timestamp": "2026-12-24T06:35:17.077503+00:00",
+    "user_query": "Calculate downtime for 5 hours at 2000 per hour",
+    "selected_tool": "calculate_downtime",
+    "arguments": {
+      "hours": 5,
+      "cost_per_hour": 2000
+    },
+    "final_response": {
+      "tool_name": "calculate_downtime",
+      "status": "success",
+      "result": {
+        "total_cost": 10000.0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-24T06:35:17.079176+00:00",
+    "user_query": "Estimate repair cost with 5000 parts and 3000 labour",
+    "selected_tool": "estimate_repair_cost",
+    "arguments": {
+      "parts_cost": 5000,
+      "labor_cost": 3000
+    },
+    "final_response": {
+      "tool_name": "estimate_repair_cost",
+      "status": "success",
+      "result": {
+        "total_repair_cost": 8000.0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-24T06:35:17.080084+00:00",
+    "user_query": "Summarize this report: Bearing replaced. Belt tension checked. Ready.",
+    "selected_tool": "generate_summary",
+    "arguments": {
+      "report_text": "Summarize this report: Bearing replaced. Belt tension checked. Ready."
+    },
+    "final_response": {
+      "tool_name": "generate_summary",
+      "status": "success",
+      "result": {
+        "summary": "Summarize this report: Bearing replaced. Belt tension checked."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-24T06:35:17.080883+00:00",
+    "user_query": "Who invented the telephone?",
+    "selected_tool": null,
+    "arguments": {},
+    "final_response": {
+      "status": "no_tool_needed",
+      "message": "No maintenance tool required for this query."
+    }
+  },
+  {
+    "timestamp": "2026-12-24T06:35:17.092865+00:00",
+    "user_query": "Negative downtime edge case",
+    "selected_tool": "calculate_downtime",
+    "arguments": {
+      "hours": -2,
+      "cost_per_hour": 1000
+    },
+    "final_response": {
+      "tool_name": "calculate_downtime",
+      "status": "validation_error",
+      "error": [
+        {
+          "type": "greater_than_equal",
+          "loc": [
+            "hours"
+          ],
+          "msg": "Input should be greater than or equal to 0",
+          "input": -2,
+          "ctx": {
+            "ge": 0.0
+          },
+          "url": "https://errors.pydantic.dev/2.14/v/greater_than_equal"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-24T06:35:17.095648+00:00",
+    "user_query": "Unknown tool edge case",
+    "selected_tool": "delete_database",
+    "arguments": {},
+    "final_response": {
+      "tool_name": "delete_database",
+      "status": "error",
+      "error": "Unsupported tool 'delete_database'."
+    }
+  }
+]
