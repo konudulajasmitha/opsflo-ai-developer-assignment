@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "complaint": "Motor wiring is damaged",
+    "category": "Electrical",
+    "priority": "Low",
+    "reason": "Classified via deterministic fallback rules.",
+    "created_at": "2026-12-24T06:34:36.366396+00:00"
+  },
+  {
+    "id": 2,
+    "complaint": "Conveyor belt is making noise",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "reason": "Classified via deterministic fallback rules.",
+    "created_at": "2026-12-24T06:34:36.397389+00:00"
+  },
+  {
+    "id": 3,
+    "complaint": "Temperature sensor is not responding",
+    "category": "Sensor",
+    "priority": "Medium",
+    "reason": "Classified via deterministic fallback rules.",
+    "created_at": "2026-12-24T06:34:36.404200+00:00"
+  },
+  {
+    "id": 4,
+    "complaint": "Machine has stopped due to overheating",
+    "category": "Unknown",
+    "priority": "High",
+    "reason": "Classified via deterministic fallback rules.",
+    "created_at": "2026-12-24T06:34:36.411424+00:00"
+  },
+  {
+    "id": 5,
+    "complaint": "Something is wrong with the machine",
+    "category": "Unknown",
+    "priority": "Low",
+    "reason": "Classified via deterministic fallback rules.",
+    "created_at": "2026-12-24T06:34:36.420393+00:00"
+  }
+]
